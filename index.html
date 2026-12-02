@@ -572,6 +572,11 @@
     .case[data-tone="miles"] .visual-pill { background: var(--amber); }
     .case[data-tone="education"] .visual-pill { background: var(--blue); }
 
+    .case-brand { align-content: center; padding: 32px; background: linear-gradient(135deg,#075985,#101725); }
+    .case-brand strong { position: relative; font-size: clamp(2rem,4vw,3rem); letter-spacing: -.04em; }
+    .case-brand span { color: #cbd5e1; letter-spacing: .1em; text-transform: uppercase; }
+    .case[data-tone="nutra"] .case-shot { object-fit: contain; object-position: center; background: #ff5e57; }
+    .case[data-tone="nutra"] .case-visual::after { display: none; }
     .case-body { padding: 22px; display: grid; gap: 16px; }
 
     .case-top {
@@ -887,7 +892,7 @@
           </div>
           <div class="proof-row" aria-label="Provas de experiencia">
             <div class="proof"><strong>8+</strong><span>anos entregando software em producao</span></div>
-            <div class="proof"><strong>7</strong><span>produtos recentes publicados ou prontos para venda</span></div>
+            <div class="proof"><strong>12</strong><span>projetos apresentados, em diferentes etapas</span></div>
             <div class="proof"><strong>IA</strong><span>RAG, Gemini, OpenAI, agentes e automacoes</span></div>
             <div class="proof"><strong>Full</strong><span>frontend, backend, banco, deploy e manutencao</span></div>
           </div>
@@ -978,6 +983,7 @@
             <h3>Trajetória profissional</h3>
             <p>Atuação full-stack em empresas de mobilidade, RH, tecnologia financeira e software empresarial.</p>
             <div class="career-list">
+              <div class="career-item"><div><strong>Banco BS2</strong><span>Prestação de serviço: colaboração na implementação de um alerta antifraude com IA Gemini.</span></div><time>2 meses</time></div>
               <div class="career-item"><div><strong>BMW Group</strong><span>Plataformas financeiras, .NET Core, React, TypeScript, Grafana, Prometheus e OpenTelemetry.</span></div><time>2025 - atual</time></div>
               <div class="career-item"><div><strong>Employer RH</strong><span>Relatórios assíncronos com RabbitMQ, ponto com reconhecimento facial, Docker, Kubernetes e PostgreSQL.</span></div><time>2023 - 2025</time></div>
               <div class="career-item"><div><strong>Meta IT</strong><span>Soluções financeiras, pagamentos, .NET Core, SQL Server, React e GraphQL.</span></div><time>2022 - 2023</time></div>
@@ -1010,9 +1016,9 @@
         <div class="section-head">
           <div>
             <p class="section-kicker">Projetos recentes</p>
-            <h2>Produtos publicados, nao so prototipos.</h2>
+            <h2>Projetos que transformam ideias em produtos.</h2>
           </div>
-          <p class="section-copy">Estes cases mostram o tipo de entrega que clientes freelance procuram: produto com proposta clara, tecnologia moderna e caminho real de monetizacao.</p>
+          <p class="section-copy">Conheça sites, sistemas e jogos em diferentes etapas, de produtos publicados a projetos em desenvolvimento e planejamento.</p>
         </div>
 
         <div class="cases-grid">
@@ -1148,6 +1154,11 @@
               </div>
             </div>
           </article>
+          <article class="case" data-tone="health"><div class="case-visual case-brand"><strong>LOOKCLY</strong><span>Tecnologia e saúde</span></div><div class="case-body"><div class="case-top"><div><span class="case-type"><i class="fa-solid fa-heart-pulse"></i> Landing page de saúde</span><h3>Lookcly</h3><p>Landing page institucional para uma empresa de tecnologia e saúde, apresentando serviços, busca por profissionais e opções de contato.</p></div><a class="case-link" href="https://lookclysaude.com.br/" target="_blank" rel="noopener" aria-label="Abrir Lookcly"><i class="fa-solid fa-arrow-up-right-from-square"></i></a></div><div class="tags"><span class="tag">React</span><span class="tag">TypeScript</span><span class="tag">Vite</span><span class="tag">Tailwind CSS</span></div></div></article>
+          <article class="case" data-tone="buzios"><div class="case-visual case-brand"><strong>ILÊ OLOMI</strong><span>Buzionline</span></div><div class="case-body"><div class="case-top"><div><span class="case-type"><i class="fa-solid fa-star"></i> Plataforma cultural</span><h3>Ilê Olomi / Buzionline</h3><p>Plataforma para o Ilê Olomi, com página pública, agendamentos e configuração de conteúdo institucional.</p></div><a class="case-link" href="https://ileolomi.com.br/" target="_blank" rel="noopener" aria-label="Abrir Ilê Olomi / Buzionline"><i class="fa-solid fa-arrow-up-right-from-square"></i></a></div><div class="tags"><span class="tag">React</span><span class="tag">Express</span><span class="tag">PostgreSQL</span></div></div></article>
+          <article class="case" data-tone="game"><div class="case-visual has-shot"><img class="case-shot" src="assets/kingdom-survivor.png" alt="Arte do jogo Kingdom Survivor" loading="lazy" /></div><div class="case-body"><div class="case-top"><div><span class="case-type"><i class="fa-solid fa-gamepad"></i> Jogo em desenvolvimento</span><h3>Kingdom Survivor</h3><p>Jogo de sobrevivência para dispositivos móveis, com ondas de inimigos, evolução de personagens, aliados e chefes.</p></div></div><div class="tags"><span class="tag">Godot</span><span class="tag">C#</span><span class="tag">Mobile</span></div></div></article>
+          <article class="case" data-tone="nursing"><div class="case-visual case-brand"><strong>ENFERMAGEM</strong><span>Direto ao Ponto</span></div><div class="case-body"><div class="case-top"><div><span class="case-type"><i class="fa-solid fa-book-medical"></i> Plataforma educacional em desenvolvimento</span><h3>Enfermagem Direto ao Ponto</h3><p>Plataforma de estudos para enfermagem, com cursos, materiais, acompanhamento de progresso e recursos de IA.</p></div></div><div class="tags"><span class="tag">Next.js</span><span class="tag">Express</span><span class="tag">Prisma</span><span class="tag">PostgreSQL</span><span class="tag">IA</span></div></div></article>
+          <article class="case" data-tone="nutra"><div class="case-visual has-shot"><img class="case-shot" src="assets/nutra.png" alt="Identidade visual do Nutra" loading="lazy" /></div><div class="case-body"><div class="case-top"><div><span class="case-type"><i class="fa-solid fa-calendar-check"></i> Projeto planejado</span><h3>Nutra</h3><p>Sistema de nutrição planejado para agendar consultas com nutricionistas. Projeto confirmado, com desenvolvimento ainda por iniciar.</p></div></div><div class="tags"><span class="tag">Nutrição</span><span class="tag">Agendamento</span></div></div></article>
         </div>
 
         <div class="impact" aria-label="Impacto dos projetos">
@@ -1291,7 +1302,7 @@
         secondaryCta: '<i class="fa-solid fa-arrow-down"></i> Ver projetos publicados',
         proofs: [
           ["8+", "anos entregando software em producao"],
-          ["7", "produtos recentes publicados ou prontos para venda"],
+          ["12", "projetos apresentados, em diferentes etapas"],
           ["IA", "RAG, Gemini, OpenAI, agentes e automacoes"],
           ["Full", "frontend, backend, banco, deploy e manutencao"]
         ],
@@ -1318,6 +1329,7 @@
         careerTitle: "Trajetória profissional",
         careerCopy: "Atuação full-stack em empresas de mobilidade, RH, tecnologia financeira e software empresarial.",
         career: [
+          ["Banco BS2", "Prestação de serviço: colaboração na implementação de um alerta antifraude com IA Gemini.", "2 meses"],
           ["BMW Group", "Plataformas financeiras, .NET Core, React, TypeScript, Grafana, Prometheus e OpenTelemetry.", "2025 - atual"],
           ["Employer RH", "Relatórios assíncronos com RabbitMQ, ponto com reconhecimento facial, Docker, Kubernetes e PostgreSQL.", "2023 - 2025"],
           ["Meta IT", "Soluções financeiras, pagamentos, .NET Core, SQL Server, React e GraphQL.", "2022 - 2023"],
@@ -1331,8 +1343,8 @@
           "Português nativo e inglês profissional."
         ],
         casesKicker: "Projetos recentes",
-        casesTitle: "Produtos publicados, nao so prototipos.",
-        casesCopy: "Estes cases mostram o tipo de entrega que clientes freelance procuram: produto com proposta clara, tecnologia moderna e caminho real de monetizacao.",
+        casesTitle: "Projetos que transformam ideias em produtos.",
+        casesCopy: "Conheça sites, sistemas e jogos em diferentes etapas, de produtos publicados a projetos em desenvolvimento e planejamento.",
         cases: [
           ["SaaS esportivo com IA", "PalpiteIA", "PWA mobile-first para criar boloes, convidar amigos por WhatsApp, registrar palpites, montar ranking e usar IA como comentarista do grupo."],
           ["SaaS educacional com IA", "AprovaAI Concursos", "Plataforma SaaS para concursos públicos com IA, simulados, PDFs, redações, flashcards, tutor, caderno de erros, assinaturas e painel admin."],
@@ -1340,7 +1352,12 @@
           ["Milhas e alertas", "Alerta Voos / Grupo de Milhas", "Plataforma de promoções aéreas e milhas com alertas personalizados, backend robusto, mensageria e banco hospedado em nuvem."],
           ["Automacao freelance", "FreelanceMonitor", "Monitor que coleta vagas, analisa oportunidades com IA, calcula score de prioridade e gera propostas personalizadas para freelancers."],
           ["Jogo web e SEO", "Marion Games / KeepieUppies", "Jogo casual de navegador com HTML5 Canvas, controles mobile, paginas publicas, SEO, politicas e estrutura preparada para monetizacao."],
-          ["Agente de atendimento", "RAG Assistant Pro", "Agente WhatsApp com IA para responder clientes, entender audios, consultar base de conhecimento, fazer agendamentos e escalar para humanos."]
+          ["Agente de atendimento", "RAG Assistant Pro", "Agente WhatsApp com IA para responder clientes, entender audios, consultar base de conhecimento, fazer agendamentos e escalar para humanos."],
+          ["Landing page de saúde","Lookcly","Landing page institucional para uma empresa de tecnologia e saúde, apresentando serviços, busca por profissionais e opções de contato."],
+          ["Plataforma cultural","Ilê Olomi / Buzionline","Plataforma para o Ilê Olomi, com página pública, agendamentos e configuração de conteúdo institucional."],
+          ["Jogo em desenvolvimento","Kingdom Survivor","Jogo de sobrevivência para dispositivos móveis, com ondas de inimigos, evolução de personagens, aliados e chefes."],
+          ["Plataforma educacional em desenvolvimento","Enfermagem Direto ao Ponto","Plataforma de estudos para enfermagem, com cursos, materiais, acompanhamento de progresso e recursos de IA."],
+          ["Projeto planejado","Nutra","Sistema de nutrição planejado para agendar consultas com nutricionistas. Projeto confirmado, com desenvolvimento ainda por iniciar."]
         ],
         impact: [
           ["Lead", "paginas com CTA, proposta e formulario"],
@@ -1393,7 +1410,7 @@
         secondaryCta: '<i class="fa-solid fa-arrow-down"></i> View live projects',
         proofs: [
           ["8+", "years shipping production software"],
-          ["7", "recent products published or ready to sell"],
+          ["12", "featured projects at different stages"],
           ["AI", "RAG, Gemini, OpenAI, agents and automations"],
           ["Full", "frontend, backend, database, deployment and maintenance"]
         ],
@@ -1420,6 +1437,7 @@
         careerTitle: "Professional experience",
         careerCopy: "Full-stack work across mobility, HR, financial technology and enterprise software companies.",
         career: [
+          ["Banco BS2", "Service contract: helped implement a fraud alert using Gemini AI.", "2 months"],
           ["BMW Group", "Financial platforms, .NET Core, React, TypeScript, Grafana, Prometheus and OpenTelemetry.", "2025 - present"],
           ["Employer RH", "Asynchronous reports with RabbitMQ, facial-recognition time tracking, Docker, Kubernetes and PostgreSQL.", "2023 - 2025"],
           ["Meta IT", "Financial and payment solutions, .NET Core, SQL Server, React and GraphQL.", "2022 - 2023"],
@@ -1433,8 +1451,8 @@
           "Native Portuguese and professional working English."
         ],
         casesKicker: "Recent projects",
-        casesTitle: "Published products, not just prototypes.",
-        casesCopy: "These cases show the kind of delivery freelance clients look for: a clear offer, modern technology and a real path to monetization.",
+        casesTitle: "Projects that turn ideas into products.",
+        casesCopy: "Explore websites, systems and games at different stages, from published products to work in development and planning.",
         cases: [
           ["Sports SaaS with AI", "PalpiteIA", "Mobile-first PWA for prediction pools, WhatsApp invites, match picks, ranking and an AI commentator for the group."],
           ["Education SaaS with AI", "AprovaAI Concursos", "SaaS platform for public exam preparation with AI, simulations, PDFs, essays, flashcards, tutor, error notebook, subscriptions and admin panel."],
@@ -1442,7 +1460,12 @@
           ["Miles and flight alerts", "Alerta Voos / Miles Group", "Flight deals and miles platform with personalized alerts, robust backend, messaging and cloud-hosted data."],
           ["Freelance automation", "FreelanceMonitor", "Monitor that collects freelance jobs, analyzes opportunities with AI, scores priority and generates personalized proposals."],
           ["Web game and SEO", "Marion Games / KeepieUppies", "Casual browser game with HTML5 Canvas, mobile controls, public pages, SEO, policies and monetization-ready structure."],
-          ["Support agent", "RAG Assistant Pro", "AI WhatsApp agent that answers clients, understands audio, searches a knowledge base, schedules appointments and escalates to humans."]
+          ["Support agent", "RAG Assistant Pro", "AI WhatsApp agent that answers clients, understands audio, searches a knowledge base, schedules appointments and escalates to humans."],
+          ["Healthcare landing page","Lookcly","Institutional landing page for a health technology company, presenting services, professional search and contact options."],
+          ["Cultural platform","Ilê Olomi / Buzionline","Platform for Ilê Olomi, with a public website, appointment requests and institutional content management."],
+          ["Game in development","Kingdom Survivor","Mobile survival game with enemy waves, character progression, allies and bosses."],
+          ["Education platform in development","Enfermagem Direto ao Ponto","Nursing study platform with courses, materials, progress tracking and AI features."],
+          ["Planned project","Nutra","A planned nutrition system for scheduling appointments with nutritionists. The project is confirmed and development has yet to begin."]
         ],
         impact: [
           ["Leads", "pages with CTA, positioning and forms"],
