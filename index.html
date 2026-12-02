@@ -433,6 +433,18 @@
       white-space: nowrap;
     }
 
+    .contract-highlight {
+      margin-top: 16px;
+      padding: 24px;
+      border: 1px solid rgba(64, 220, 220, .28);
+      border-radius: var(--radius);
+      background: linear-gradient(120deg, rgba(18, 91, 100, .2), rgba(255, 255, 255, .025));
+    }
+    .contract-highlight .contract-label { color: var(--cyan); font-family: var(--mono); font-size: .75rem; font-weight: 900; letter-spacing: .08em; text-transform: uppercase; }
+    .contract-highlight h3 { margin: 8px 0; }
+    .contract-highlight p { color: var(--muted); max-width: 70ch; margin: 0; }
+    .contract-highlight .tags { margin-top: 16px; }
+
     .tech-cloud {
       display: flex;
       flex-wrap: wrap;
@@ -980,7 +992,6 @@
             <h3>Trajetória profissional</h3>
             <p>Atuação full-stack em empresas de mobilidade, RH, tecnologia financeira e software empresarial.</p>
             <div class="career-list">
-              <div class="career-item"><div><strong>Banco BS2</strong><span>Prestação de serviço: colaboração na implementação de um alerta antifraude com IA Gemini.</span></div><time>2 meses</time></div>
               <div class="career-item"><div><strong>BMW Group</strong><span>Plataformas financeiras, .NET Core, React, TypeScript, Grafana, Prometheus e OpenTelemetry.</span></div><time>2025 - atual</time></div>
               <div class="career-item"><div><strong>Employer RH</strong><span>Relatórios assíncronos com RabbitMQ, ponto com reconhecimento facial, Docker, Kubernetes e PostgreSQL.</span></div><time>2023 - 2025</time></div>
               <div class="career-item"><div><strong>Meta IT</strong><span>Soluções financeiras, pagamentos, .NET Core, SQL Server, React e GraphQL.</span></div><time>2022 - 2023</time></div>
@@ -1005,6 +1016,12 @@
             </div>
           </article>
         </div>
+        <article class="contract-highlight">
+          <span class="contract-label">Prestação de serviço · 2 meses</span>
+          <h3>Banco BS2</h3>
+          <p>Colaborei na implementação de um alerta antifraude usando inteligência artificial Gemini.</p>
+          <div class="tags"><span class="tag">Antifraude</span><span class="tag">Gemini</span><span class="tag">IA</span></div>
+        </article>
       </div>
     </section>
 
@@ -1326,12 +1343,13 @@
         careerTitle: "Trajetória profissional",
         careerCopy: "Atuação full-stack em empresas de mobilidade, RH, tecnologia financeira e software empresarial.",
         career: [
-          ["Banco BS2", "Prestação de serviço: colaboração na implementação de um alerta antifraude com IA Gemini.", "2 meses"],
           ["BMW Group", "Plataformas financeiras, .NET Core, React, TypeScript, Grafana, Prometheus e OpenTelemetry.", "2025 - atual"],
           ["Employer RH", "Relatórios assíncronos com RabbitMQ, ponto com reconhecimento facial, Docker, Kubernetes e PostgreSQL.", "2023 - 2025"],
           ["Meta IT", "Soluções financeiras, pagamentos, .NET Core, SQL Server, React e GraphQL.", "2022 - 2023"],
           ["MPS Informática", "Sistemas empresariais, APIs, integrações frontend, SQL Server, testes e revisão de código.", "2018 - 2022"]
         ],
+        contractLabel: "Prestação de serviço · 2 meses",
+        contractCopy: "Colaborei na implementação de um alerta antifraude usando inteligência artificial Gemini.",
         stackTitle: "Stack que uso para entregar",
         stackCopy: "Combino backend sólido, frontend moderno, cloud, observabilidade e IA aplicada quando ela realmente melhora o produto.",
         certs: [
@@ -1434,12 +1452,13 @@
         careerTitle: "Professional experience",
         careerCopy: "Full-stack work across mobility, HR, financial technology and enterprise software companies.",
         career: [
-          ["Banco BS2", "Service contract: helped implement a fraud alert using Gemini AI.", "2 months"],
           ["BMW Group", "Financial platforms, .NET Core, React, TypeScript, Grafana, Prometheus and OpenTelemetry.", "2025 - present"],
           ["Employer RH", "Asynchronous reports with RabbitMQ, facial-recognition time tracking, Docker, Kubernetes and PostgreSQL.", "2023 - 2025"],
           ["Meta IT", "Financial and payment solutions, .NET Core, SQL Server, React and GraphQL.", "2022 - 2023"],
           ["MPS Informática", "Enterprise systems, APIs, frontend integrations, SQL Server, tests and code review.", "2018 - 2022"]
         ],
+        contractLabel: "Service contract · 2 months",
+        contractCopy: "I helped implement a fraud alert using Gemini AI.",
         stackTitle: "Stack I use to deliver",
         stackCopy: "I combine solid backend work, modern frontend, cloud, observability and applied AI when it truly improves the product.",
         certs: [
@@ -1560,6 +1579,8 @@
           el.querySelector("p").textContent = t.stackCopy;
         }
       });
+      document.querySelector(".contract-label").textContent = t.contractLabel;
+      document.querySelector(".contract-highlight p").textContent = t.contractCopy;
       document.querySelectorAll(".career-item").forEach((el, i) => {
         el.querySelector("strong").textContent = t.career[i][0];
         el.querySelector("span").textContent = t.career[i][1];
